@@ -1,0 +1,65 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Native
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# Debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+# Windows system files
+ntuser.*
+*.LOG1
+*.LOG2
+*.ini
+*.regtrans-ms
+*.blf
+*.TM.*
+*.TMContainer*
+*.TxR.*
+*_auth_token
+
+# Windows user directories
+"Application Data/"
+"Cookies/"
+"Local Settings/"
+"My Documents/"
+"NetHood/"
+"PrintHood/"
+"Recent/"
+"SendTo/"
+"Start Menu/"
+"Templates/"
+"Pictures/"
+"Saved Games/"
+"Searches/"
+"Videos/"
+AppData/
