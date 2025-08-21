@@ -63,3 +63,11 @@ ntuser.*
 "Searches/"
 "Videos/"
 AppData/
+
+# Windows system and temp files
+AppData/Local/Packages/
+AppData/Local/Temp/
+*.json
+*.xml
+xml_file*
+dashboard*
